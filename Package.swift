@@ -8,8 +8,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FiresideSDK",
-            url: "https://github.com/fireside-hq/fireside-ios-sdk/releases/download/0.0.1-test4/FiresideSDK.xcframework.zip",
-            checksum: "80524bda8dae0a965ea7263217510b382f37425df698730bdd8cfeceb74a626f"
+            url: "https://github.com/fireside-hq/fireside-ios-sdk/releases/download/0.2.0-test/FiresideSDK.xcframework.zip",
+            checksum: "5737452a95e11e864c7ea1f1114b199fd72d5ff3b740fcf2d795254aa3fafa17"
         )
     ]
 )
